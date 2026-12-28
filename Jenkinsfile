@@ -1,9 +1,6 @@
 pipeline {
     agent any {
-        triggers {
-            githubPush()
-        }
-
+       
     environment {
         DEPLOY_SERVER = 'ubuntu@13.207.203.240'
         APP_DIR = '/opt/python-app'
