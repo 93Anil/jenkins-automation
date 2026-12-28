@@ -1,6 +1,6 @@
 pipeline {
-    agent any {
-       
+    agent any
+
     environment {
         DEPLOY_SERVER = 'ubuntu@13.207.203.240'
         APP_DIR = '/opt/python-app'
@@ -72,5 +72,4 @@ sudo systemctl restart python-app"
             }
         }
     }
-}
 }
